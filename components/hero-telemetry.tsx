@@ -127,7 +127,7 @@ export function HeroTelemetry() {
 
               <div className="flex justify-between items-center py-1 border-b border-zinc-900">
                 <span className="text-zinc-500">API_SERVER</span>
-                <span className="text-[var(--accent)] font-semibold">api.ayodejib.dev</span>
+                <span className="text-[var(--accent)] font-semibold">api.ayodeji.name.ng</span>
               </div>
 
               <div className="flex justify-between items-center py-1 border-b border-zinc-900">

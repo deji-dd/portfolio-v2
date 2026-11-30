@@ -12,7 +12,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     status: "PRODUCTION",
     role: "Creator & Systems Architect",
     period: "2026 - Present",
-    liveUrl: "https://bufferflow.ayodejib.dev",
+    liveUrl: "https://bufferflow.ayodeji.name.ng",
     repoUrl: "https://github.com/deji-dd/bufferflow",
     stack: [
       "Bun",

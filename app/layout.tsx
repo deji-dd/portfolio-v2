@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     "DevOps",
     "ERPNext",
   ],
-  authors: [{ name: "Ayodeji B.", url: "https://api.ayodejib.dev" }],
+  authors: [{ name: "Ayodeji B.", url: "https://api.ayodeji.name.ng" }],
   creator: "Ayodeji B.",
   openGraph: {
     title: "Ayodeji B. // Full Stack Engineer & Systems Administrator",
     description:
       "Merging modern web architectures with resilient, containerized infrastructure. Explore interactive project topologies, real-time telemetry, and production contracts.",
-    url: "https://ayodejib.dev",
+    url: "https://ayodeji.name.ng",
     siteName: "Ayodeji B. Portfolio v2",
     locale: "en_US",
     type: "website",
