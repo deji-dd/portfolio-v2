@@ -74,7 +74,7 @@ export async function POST(req: NextRequest) {
     }
 
     const data = await resend.emails.send({
-      from: "Portfolio Contact <contact@mail.ayodeji.name.ng>",
+      from: "Portfolio Contact <contact@ayodeji.name.ng>",
       to: ["ayodeji@ayodeji.name.ng"],
       replyTo: safeEmail,
       subject: `New Signal from Portfolio: ${safeEmail}`,
